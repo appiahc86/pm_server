@@ -430,7 +430,7 @@ const userAuthController = {
                 await handleFailedLogin(userType, normalizedPhone);
                 return res.status(400).json({
                     success: false,
-                    message: 'Invalid credentials'
+                    message: userType === 'user' ? 'Invalid PIN' : 'Invalid Password'
                 });
             }
 

@@ -11,7 +11,7 @@ holders in the mobile app). It does not cover admin, merchant, or field-agent en
 
 ## Base URL
 
-https://server.smartservepay.com/
+https://server.smartservepay.com
 
 | Mount path       | Router file                                              |
 |------------------|-----------------------------------------------------------|

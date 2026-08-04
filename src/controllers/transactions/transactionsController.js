@@ -81,7 +81,6 @@ const transactionsController = {
                 }
             });
 
-
         }catch (error) {
             logger.error('Transactions Controller lookup card number');
             logger.error(error)
